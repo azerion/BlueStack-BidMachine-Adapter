@@ -2,7 +2,7 @@ Pod::Spec.new do |s|
 
 s.authors = 'Azerion'
 s.name = 'BlueStackBidMachineAdapter'
-s.version = '6.1.2'
+s.version = '6.2.0'
 s.static_framework = true
 s.license = 'MIT'
 s.platform = :ios, '15.0'
@@ -15,7 +15,7 @@ s.documentation_url = 'https://developers.bluestack.app/ios/mediation/primairy/s
 s.vendored_frameworks = "BlueStackBidMachineAdapter.xcframework"
 s.ios.deployment_target = '15.0'
 
-s.dependency 'BlueStack-SDK', '>=6.1.0', '< 6.2.0'
+s.dependency 'BlueStack-SDK', '>=6.2.0', '< 6.3.0'
 s.dependency 'BidMachine', '3.8.2'
 
 s.pod_target_xcconfig =

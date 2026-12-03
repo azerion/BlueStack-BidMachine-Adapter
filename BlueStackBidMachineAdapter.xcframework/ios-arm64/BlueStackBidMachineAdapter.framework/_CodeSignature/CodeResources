@@ -6,27 +6,27 @@
 	<dict>
 		<key>Info.plist</key>
 		<data>
-		RST7xsa//pGMhFmam7Mh7r+rkc4=
+		KFAFWgDuxIryu4ggisFqA0sTid0=
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		4+KzSC54r25boGdpefQuDpBru3U=
+		EYhzIRITpQY9ndkAJHtiZUouV80=
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		6RCf5/1XzON8k++NpEn620VlX0k=
+		aFoknGxp76DjP18bK7CgYxiIBS0=
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		E0h8x8FruIkPZrqDy9NnhDiDrvY=
+		looy+VmjaBndxInRYCB3mcmxTxc=
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		6RCf5/1XzON8k++NpEn620VlX0k=
+		aFoknGxp76DjP18bK7CgYxiIBS0=
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		7ht4LhFuHARMdvXdmQEbFRdxIz8=
+		To8BISr9aU+Fn3QNuIk4pZrUh/I=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -35,55 +35,55 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			4+KzSC54r25boGdpefQuDpBru3U=
+			EYhzIRITpQY9ndkAJHtiZUouV80=
 			</data>
 			<key>hash2</key>
 			<data>
-			VufRlJA6j1HnpqFt/X7Vpd8/4nkFU9DYU0uzwaExULI=
+			SuQo0JPsokkauzgIwc0jhO5PWPvcxHOPWXTyAyrsksg=
 			</data>
 		</dict>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			6RCf5/1XzON8k++NpEn620VlX0k=
+			aFoknGxp76DjP18bK7CgYxiIBS0=
 			</data>
 			<key>hash2</key>
 			<data>
-			81iUWLGXxI2SNaO9iAwXabAJocKaLB41kD+MMLi01G4=
+			NjmZ3WrN76JGiL/3jvJyJZNQOoqE+xZ6cpCFNp9o+q8=
 			</data>
 		</dict>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			E0h8x8FruIkPZrqDy9NnhDiDrvY=
+			looy+VmjaBndxInRYCB3mcmxTxc=
 			</data>
 			<key>hash2</key>
 			<data>
-			PChmL1xdgaYoBD3vdaFgM5bNh2jIUhB7U2r+Ff+sqQw=
+			5XZglENDWkvSgvZDxbr0GFyk2KiB9/eXHAzcxq5DU7Q=
 			</data>
 		</dict>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			6RCf5/1XzON8k++NpEn620VlX0k=
+			aFoknGxp76DjP18bK7CgYxiIBS0=
 			</data>
 			<key>hash2</key>
 			<data>
-			81iUWLGXxI2SNaO9iAwXabAJocKaLB41kD+MMLi01G4=
+			NjmZ3WrN76JGiL/3jvJyJZNQOoqE+xZ6cpCFNp9o+q8=
 			</data>
 		</dict>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			7ht4LhFuHARMdvXdmQEbFRdxIz8=
+			To8BISr9aU+Fn3QNuIk4pZrUh/I=
 			</data>
 			<key>hash2</key>
 			<data>
-			6WlPVMi1uXDzxIlDA5NSDMExDRQnAqUqENlVF2ne+qk=
+			C8NXF3v+qVJU6LXsUtY6pkzdTC1dmBBFxVoNWVcHUvE=
 			</data>
 		</dict>
 	</dict>

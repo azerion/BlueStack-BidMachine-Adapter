@@ -6,47 +6,47 @@
 	<dict>
 		<key>Info.plist</key>
 		<data>
-		tZ3Btdd3otEcyfxVf9BIr5DAIeg=
+		sbawvHw3VRO4gl/85/EFmnZaWas=
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		T4XMtgi/Iw3qSdzrZQ5xUiK8XrY=
+		Js8AKwm4ffyWhOTcjgiia8opTrk=
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		rCi5xADc05JgL3vgDVMr3BmYLNg=
+		nXLrUT6/QSvsOzzjhAcGXawjFag=
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		hxA23ORlL0pjbHhmccmubUbhTQM=
+		JsnSM/31g72EXPyHQ1BimJs+6io=
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		rCi5xADc05JgL3vgDVMr3BmYLNg=
+		nXLrUT6/QSvsOzzjhAcGXawjFag=
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		htxVNuEcH+ppSqXw9xeoN7fTUhc=
+		YfW9WDIkVVRghOsedq218wTJ1M0=
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		T4XMtgi/Iw3qSdzrZQ5xUiK8XrY=
+		Js8AKwm4ffyWhOTcjgiia8opTrk=
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		RYs8EeEfhtGUVl6nMvOU+wp6cAE=
+		nA4GIvS51LvaNCriBhPZt0xbQqs=
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		V4sJiuipfx+OQVADyzMT1eeK96U=
+		r0V2xWc7v4RJ+BlIIMY+LDLRbk4=
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		RYs8EeEfhtGUVl6nMvOU+wp6cAE=
+		nA4GIvS51LvaNCriBhPZt0xbQqs=
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		vZIou1zRs2xjkXdWw2Fa1XweAbE=
+		uNu78/XOAkB7HTvjmzIc0eMhX6M=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -55,110 +55,110 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			T4XMtgi/Iw3qSdzrZQ5xUiK8XrY=
+			Js8AKwm4ffyWhOTcjgiia8opTrk=
 			</data>
 			<key>hash2</key>
 			<data>
-			aifGBBUHBrLSMTxYzNej/dntlBaDPMnoOkc0ZFwxB6k=
+			RMWUvJMKKWImIuHmki7FxRT+ig/7qzi/eaWIg+IhvdA=
 			</data>
 		</dict>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			rCi5xADc05JgL3vgDVMr3BmYLNg=
+			nXLrUT6/QSvsOzzjhAcGXawjFag=
 			</data>
 			<key>hash2</key>
 			<data>
-			FhKFSDW3sMyg1heOjfejC3k0laU+szV6U99QerLx2Gg=
+			CgZIxE0Dtu7U6LbMMx+RddsEMWz8ooT/f/27+xPqtYo=
 			</data>
 		</dict>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			hxA23ORlL0pjbHhmccmubUbhTQM=
+			JsnSM/31g72EXPyHQ1BimJs+6io=
 			</data>
 			<key>hash2</key>
 			<data>
-			iFSOYQSiQrAbTKHmkPv1Pcustd0xZuoiFg99ytEU5AI=
+			r4H0PLS/laHnLYkv5a8Av1+k1gwbTD+UEMGND753fYk=
 			</data>
 		</dict>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			rCi5xADc05JgL3vgDVMr3BmYLNg=
+			nXLrUT6/QSvsOzzjhAcGXawjFag=
 			</data>
 			<key>hash2</key>
 			<data>
-			FhKFSDW3sMyg1heOjfejC3k0laU+szV6U99QerLx2Gg=
+			CgZIxE0Dtu7U6LbMMx+RddsEMWz8ooT/f/27+xPqtYo=
 			</data>
 		</dict>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			htxVNuEcH+ppSqXw9xeoN7fTUhc=
+			YfW9WDIkVVRghOsedq218wTJ1M0=
 			</data>
 			<key>hash2</key>
 			<data>
-			7EfAW+oGJJiJ61HW98dP14FRxvYE2gFVOP79AIEQdss=
+			L9boqDNNWZ+nYnUffFEg/soGRA2lVpoA+dpiBFXHem0=
 			</data>
 		</dict>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			T4XMtgi/Iw3qSdzrZQ5xUiK8XrY=
+			Js8AKwm4ffyWhOTcjgiia8opTrk=
 			</data>
 			<key>hash2</key>
 			<data>
-			aifGBBUHBrLSMTxYzNej/dntlBaDPMnoOkc0ZFwxB6k=
+			RMWUvJMKKWImIuHmki7FxRT+ig/7qzi/eaWIg+IhvdA=
 			</data>
 		</dict>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			RYs8EeEfhtGUVl6nMvOU+wp6cAE=
+			nA4GIvS51LvaNCriBhPZt0xbQqs=
 			</data>
 			<key>hash2</key>
 			<data>
-			fXoJ8MDB3PU2Uw1liX4oYf/Ogv5IX7J/limOFJWkDEY=
+			yu91+hZktiKbDpP1p8aQ2bZNlLJrGtmR6jPbdgF8EKE=
 			</data>
 		</dict>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			V4sJiuipfx+OQVADyzMT1eeK96U=
+			r0V2xWc7v4RJ+BlIIMY+LDLRbk4=
 			</data>
 			<key>hash2</key>
 			<data>
-			96pwIlBzYeneDLMmgQ400zEAs40hgZQzPW9UsPMr7c0=
+			ymIOEstFhuDTtMUd+0DP08Orjr9j1qOo1qdkO1cZUnk=
 			</data>
 		</dict>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			RYs8EeEfhtGUVl6nMvOU+wp6cAE=
+			nA4GIvS51LvaNCriBhPZt0xbQqs=
 			</data>
 			<key>hash2</key>
 			<data>
-			fXoJ8MDB3PU2Uw1liX4oYf/Ogv5IX7J/limOFJWkDEY=
+			yu91+hZktiKbDpP1p8aQ2bZNlLJrGtmR6jPbdgF8EKE=
 			</data>
 		</dict>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			vZIou1zRs2xjkXdWw2Fa1XweAbE=
+			uNu78/XOAkB7HTvjmzIc0eMhX6M=
 			</data>
 			<key>hash2</key>
 			<data>
-			KgHLCVc//TpyjPxCEd6hAkrO3umviHTxQZ6ex5Tz59M=
+			6Vps8uQMNBN5JhJoKPPa3DqC2aX/0trnDN7HrvY+Lr4=
 			</data>
 		</dict>
 	</dict>
