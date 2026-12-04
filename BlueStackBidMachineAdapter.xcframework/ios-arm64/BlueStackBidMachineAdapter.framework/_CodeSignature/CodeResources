@@ -10,7 +10,7 @@
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		EYhzIRITpQY9ndkAJHtiZUouV80=
+		3ITJNUYZjbWESRKOWK6LVZTqf/k=
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -26,7 +26,7 @@
 		</data>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		To8BISr9aU+Fn3QNuIk4pZrUh/I=
+		uI44OpfnKNEbuSCINkfryIJGjpE=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -35,11 +35,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			EYhzIRITpQY9ndkAJHtiZUouV80=
+			3ITJNUYZjbWESRKOWK6LVZTqf/k=
 			</data>
 			<key>hash2</key>
 			<data>
-			SuQo0JPsokkauzgIwc0jhO5PWPvcxHOPWXTyAyrsksg=
+			PQlKv8pHvs/tW819kZg7WoHdP302vqzvjOG9ON7v1jA=
 			</data>
 		</dict>
 		<key>Modules/BlueStackBidMachineAdapter.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -79,11 +79,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			To8BISr9aU+Fn3QNuIk4pZrUh/I=
+			uI44OpfnKNEbuSCINkfryIJGjpE=
 			</data>
 			<key>hash2</key>
 			<data>
-			C8NXF3v+qVJU6LXsUtY6pkzdTC1dmBBFxVoNWVcHUvE=
+			pBggFcnuWDYx2e4e226dJFoSd110LGx4ItQ9BNepAS0=
 			</data>
 		</dict>
 	</dict>
